@@ -1,0 +1,16 @@
+60.600000 s • 1818 frames • 720 × 1280 • 30 fps • H.264/AAC
+36 shots • 90 caption cues • Full stream decode passed
+
+
+  Integrated loudness:
+    I:         -15.0 LUFS
+    Threshold: -25.2 LUFS
+
+  Loudness range:
+    LRA:         1.5 LU
+    Threshold: -35.2 LUFS
+    LRA low:   -15.9 LUFS
+    LRA high:  -14.4 LUFS
+
+  True peak:
+    Peak:       -1.9 dBFS

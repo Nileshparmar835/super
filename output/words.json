@@ -1,0 +1,897 @@
+[
+  {
+    "text": "Three",
+    "start": 0.0895,
+    "end": 0.3145
+  },
+  {
+    "text": "men",
+    "start": 0.3645,
+    "end": 0.5895
+  },
+  {
+    "text": "in",
+    "start": 0.6395,
+    "end": 0.7395
+  },
+  {
+    "text": "three",
+    "start": 0.8145,
+    "end": 1.0395
+  },
+  {
+    "text": "different",
+    "start": 1.0895,
+    "end": 1.3395
+  },
+  {
+    "text": "countries",
+    "start": 1.3895,
+    "end": 2.2145
+  },
+  {
+    "text": "said",
+    "start": 2.3145,
+    "end": 2.4645
+  },
+  {
+    "text": "they",
+    "start": 2.4895,
+    "end": 2.6145
+  },
+  {
+    "text": "slept",
+    "start": 2.7145,
+    "end": 3.0395
+  },
+  {
+    "text": "with the",
+    "start": 3.0645,
+    "end": 3.2645
+  },
+  {
+    "text": "same",
+    "start": 3.3395,
+    "end": 3.6395
+  },
+  {
+    "text": "woman",
+    "start": 3.6895,
+    "end": 3.9645
+  },
+  {
+    "text": "on the",
+    "start": 4.0145,
+    "end": 4.1895
+  },
+  {
+    "text": "same",
+    "start": 4.2645,
+    "end": 4.5145
+  },
+  {
+    "text": "night.",
+    "start": 4.5645,
+    "end": 4.8079
+  },
+  {
+    "text": "One",
+    "start": 4.9627,
+    "end": 5.1627
+  },
+  {
+    "text": "in",
+    "start": 5.1877,
+    "end": 5.2877
+  },
+  {
+    "text": "Paris.",
+    "start": 5.3377,
+    "end": 5.9377
+  },
+  {
+    "text": "One",
+    "start": 6.0127,
+    "end": 6.1877
+  },
+  {
+    "text": "in",
+    "start": 6.2377,
+    "end": 6.3377
+  },
+  {
+    "text": "Rome.",
+    "start": 6.3877,
+    "end": 6.7627
+  },
+  {
+    "text": "And",
+    "start": 6.8127,
+    "end": 6.8877
+  },
+  {
+    "text": "one",
+    "start": 6.9377,
+    "end": 7.1377
+  },
+  {
+    "text": "in",
+    "start": 7.1877,
+    "end": 7.2877
+  },
+  {
+    "text": "Berlin.",
+    "start": 7.3377,
+    "end": 7.7825
+  },
+  {
+    "text": "A",
+    "start": 8.0072,
+    "end": 8.0554
+  },
+  {
+    "text": "tabloid",
+    "start": 8.1278,
+    "end": 8.6587
+  },
+  {
+    "text": "blamed",
+    "start": 8.707,
+    "end": 8.9724
+  },
+  {
+    "text": "her",
+    "start": 8.9966,
+    "end": 9.0689
+  },
+  {
+    "text": "for a",
+    "start": 9.1413,
+    "end": 9.3344
+  },
+  {
+    "text": "rise",
+    "start": 9.4068,
+    "end": 9.9618
+  },
+  {
+    "text": "in",
+    "start": 10.0101,
+    "end": 10.1307
+  },
+  {
+    "text": "HIV",
+    "start": 10.2031,
+    "end": 10.7581
+  },
+  {
+    "text": "diagnoses",
+    "start": 10.8064,
+    "end": 11.6027
+  },
+  {
+    "text": "across",
+    "start": 11.651,
+    "end": 11.9888
+  },
+  {
+    "text": "Europe.",
+    "start": 12.0612,
+    "end": 12.4354
+  },
+  {
+    "text": "There was",
+    "start": 12.6275,
+    "end": 12.8775
+  },
+  {
+    "text": "just",
+    "start": 12.9025,
+    "end": 13.1275
+  },
+  {
+    "text": "one",
+    "start": 13.1775,
+    "end": 13.3525
+  },
+  {
+    "text": "problem.",
+    "start": 13.4025,
+    "end": 14.2275
+  },
+  {
+    "text": "The",
+    "start": 14.2775,
+    "end": 14.3775
+  },
+  {
+    "text": "entire",
+    "start": 14.4275,
+    "end": 14.8775
+  },
+  {
+    "text": "story",
+    "start": 14.9525,
+    "end": 15.3525
+  },
+  {
+    "text": "was",
+    "start": 15.4025,
+    "end": 15.5525
+  },
+  {
+    "text": "fake.",
+    "start": 15.6525,
+    "end": 16.0395
+  },
+  {
+    "text": "When",
+    "start": 16.3246,
+    "end": 16.4246
+  },
+  {
+    "text": "a",
+    "start": 16.4496,
+    "end": 16.4746
+  },
+  {
+    "text": "reporter",
+    "start": 16.5246,
+    "end": 16.9746
+  },
+  {
+    "text": "asked",
+    "start": 17.0496,
+    "end": 17.2746
+  },
+  {
+    "text": "for",
+    "start": 17.3246,
+    "end": 17.4246
+  },
+  {
+    "text": "proof,",
+    "start": 17.4746,
+    "end": 18.0746
+  },
+  {
+    "text": "all",
+    "start": 18.1246,
+    "end": 18.2996
+  },
+  {
+    "text": "three",
+    "start": 18.3746,
+    "end": 18.5996
+  },
+  {
+    "text": "men",
+    "start": 18.6496,
+    "end": 18.8996
+  },
+  {
+    "text": "sent",
+    "start": 18.9746,
+    "end": 19.1246
+  },
+  {
+    "text": "him",
+    "start": 19.1496,
+    "end": 19.2496
+  },
+  {
+    "text": "a",
+    "start": 19.2746,
+    "end": 19.2996
+  },
+  {
+    "text": "photo.",
+    "start": 19.3746,
+    "end": 19.8137
+  },
+  {
+    "text": "Different",
+    "start": 19.9648,
+    "end": 20.2148
+  },
+  {
+    "text": "streets.",
+    "start": 20.2648,
+    "end": 20.8648
+  },
+  {
+    "text": "Different",
+    "start": 20.9148,
+    "end": 21.1648
+  },
+  {
+    "text": "hotels.",
+    "start": 21.1898,
+    "end": 21.9898
+  },
+  {
+    "text": "Same",
+    "start": 22.0898,
+    "end": 22.3648
+  },
+  {
+    "text": "woman",
+    "start": 22.4398,
+    "end": 22.7398
+  },
+  {
+    "text": "in",
+    "start": 22.7898,
+    "end": 22.8398
+  },
+  {
+    "text": "a",
+    "start": 22.8648,
+    "end": 22.9148
+  },
+  {
+    "text": "yellow",
+    "start": 22.9898,
+    "end": 23.3148
+  },
+  {
+    "text": "coat.",
+    "start": 23.3898,
+    "end": 23.7408
+  },
+  {
+    "text": "Then",
+    "start": 23.904,
+    "end": 24.004
+  },
+  {
+    "text": "he",
+    "start": 24.029,
+    "end": 24.104
+  },
+  {
+    "text": "spotted",
+    "start": 24.179,
+    "end": 24.629
+  },
+  {
+    "text": "something",
+    "start": 24.679,
+    "end": 25.054
+  },
+  {
+    "text": "on",
+    "start": 25.104,
+    "end": 25.204
+  },
+  {
+    "text": "her",
+    "start": 25.229,
+    "end": 25.329
+  },
+  {
+    "text": "sleeve.",
+    "start": 25.429,
+    "end": 25.9353
+  },
+  {
+    "text": "A",
+    "start": 26.3353,
+    "end": 26.4103
+  },
+  {
+    "text": "bee.",
+    "start": 26.5103,
+    "end": 26.9531
+  },
+  {
+    "text": "In",
+    "start": 27.295,
+    "end": 27.395
+  },
+  {
+    "text": "every",
+    "start": 27.47,
+    "end": 27.72
+  },
+  {
+    "text": "single",
+    "start": 27.795,
+    "end": 28.07
+  },
+  {
+    "text": "picture,",
+    "start": 28.12,
+    "end": 28.895
+  },
+  {
+    "text": "that",
+    "start": 28.945,
+    "end": 29.12
+  },
+  {
+    "text": "bee",
+    "start": 29.17,
+    "end": 29.32
+  },
+  {
+    "text": "had",
+    "start": 29.37,
+    "end": 29.495
+  },
+  {
+    "text": "its",
+    "start": 29.52,
+    "end": 29.645
+  },
+  {
+    "text": "left",
+    "start": 29.72,
+    "end": 29.97
+  },
+  {
+    "text": "wing",
+    "start": 30.045,
+    "end": 30.32
+  },
+  {
+    "text": "folded",
+    "start": 30.42,
+    "end": 30.845
+  },
+  {
+    "text": "at",
+    "start": 30.895,
+    "end": 30.945
+  },
+  {
+    "text": "exactly",
+    "start": 30.995,
+    "end": 31.52
+  },
+  {
+    "text": "the",
+    "start": 31.57,
+    "end": 31.645
+  },
+  {
+    "text": "same",
+    "start": 31.72,
+    "end": 31.995
+  },
+  {
+    "text": "angle.",
+    "start": 32.07,
+    "end": 32.4161
+  },
+  {
+    "text": "He",
+    "start": 32.599,
+    "end": 32.674
+  },
+  {
+    "text": "stacked",
+    "start": 32.724,
+    "end": 33.024
+  },
+  {
+    "text": "the",
+    "start": 33.049,
+    "end": 33.099
+  },
+  {
+    "text": "photos,",
+    "start": 33.174,
+    "end": 34.024
+  },
+  {
+    "text": "lined",
+    "start": 34.099,
+    "end": 34.449
+  },
+  {
+    "text": "up",
+    "start": 34.474,
+    "end": 34.574
+  },
+  {
+    "text": "the",
+    "start": 34.599,
+    "end": 34.649
+  },
+  {
+    "text": "buttons,",
+    "start": 34.699,
+    "end": 35.274
+  },
+  {
+    "text": "and",
+    "start": 35.324,
+    "end": 35.399
+  },
+  {
+    "text": "the",
+    "start": 35.424,
+    "end": 35.474
+  },
+  {
+    "text": "whole",
+    "start": 35.524,
+    "end": 35.749
+  },
+  {
+    "text": "street",
+    "start": 35.799,
+    "end": 36.074
+  },
+  {
+    "text": "changed",
+    "start": 36.124,
+    "end": 36.474
+  },
+  {
+    "text": "around",
+    "start": 36.524,
+    "end": 36.824
+  },
+  {
+    "text": "her.",
+    "start": 36.849,
+    "end": 36.9925
+  },
+  {
+    "text": "She",
+    "start": 37.219,
+    "end": 37.319
+  },
+  {
+    "text": "never",
+    "start": 37.369,
+    "end": 37.669
+  },
+  {
+    "text": "moved",
+    "start": 37.744,
+    "end": 38.069
+  },
+  {
+    "text": "an",
+    "start": 38.094,
+    "end": 38.169
+  },
+  {
+    "text": "inch.",
+    "start": 38.244,
+    "end": 38.6231
+  },
+  {
+    "text": "He",
+    "start": 38.9228,
+    "end": 38.9978
+  },
+  {
+    "text": "tracked",
+    "start": 39.0478,
+    "end": 39.3478
+  },
+  {
+    "text": "down",
+    "start": 39.3978,
+    "end": 39.6228
+  },
+  {
+    "text": "the",
+    "start": 39.6478,
+    "end": 39.7228
+  },
+  {
+    "text": "original",
+    "start": 39.7728,
+    "end": 40.1978
+  },
+  {
+    "text": "photograph",
+    "start": 40.2728,
+    "end": 41.0478
+  },
+  {
+    "text": "and",
+    "start": 41.1478,
+    "end": 41.2228
+  },
+  {
+    "text": "pulled",
+    "start": 41.2728,
+    "end": 41.5228
+  },
+  {
+    "text": "back",
+    "start": 41.5728,
+    "end": 41.7978
+  },
+  {
+    "text": "the",
+    "start": 41.8228,
+    "end": 41.8728
+  },
+  {
+    "text": "crop.",
+    "start": 41.9228,
+    "end": 42.3374
+  },
+  {
+    "text": "She",
+    "start": 42.5463,
+    "end": 42.6213
+  },
+  {
+    "text": "was",
+    "start": 42.6463,
+    "end": 42.7213
+  },
+  {
+    "text": "standing",
+    "start": 42.7463,
+    "end": 43.0963
+  },
+  {
+    "text": "beside",
+    "start": 43.1213,
+    "end": 43.4463
+  },
+  {
+    "text": "a",
+    "start": 43.4713,
+    "end": 43.4963
+  },
+  {
+    "text": "sign",
+    "start": 43.5713,
+    "end": 44.1963
+  },
+  {
+    "text": "offering",
+    "start": 44.2963,
+    "end": 44.6463
+  },
+  {
+    "text": "free",
+    "start": 44.7463,
+    "end": 44.9713
+  },
+  {
+    "text": "H",
+    "start": 45.0213,
+    "end": 45.2713
+  },
+  {
+    "text": "I",
+    "start": 45.3463,
+    "end": 45.4463
+  },
+  {
+    "text": "V",
+    "start": 45.4963,
+    "end": 45.6713
+  },
+  {
+    "text": "tests.",
+    "start": 45.7463,
+    "end": 46.2328
+  },
+  {
+    "text": "A",
+    "start": 46.5311,
+    "end": 46.5811
+  },
+  {
+    "text": "new",
+    "start": 46.6561,
+    "end": 46.8311
+  },
+  {
+    "text": "diagnosis",
+    "start": 46.9061,
+    "end": 47.6561
+  },
+  {
+    "text": "tells",
+    "start": 47.7311,
+    "end": 48.0311
+  },
+  {
+    "text": "you",
+    "start": 48.0811,
+    "end": 48.2311
+  },
+  {
+    "text": "when",
+    "start": 48.2811,
+    "end": 48.4061
+  },
+  {
+    "text": "someone",
+    "start": 48.4811,
+    "end": 48.7311
+  },
+  {
+    "text": "found",
+    "start": 48.8061,
+    "end": 49.0811
+  },
+  {
+    "text": "out.",
+    "start": 49.1311,
+    "end": 49.7561
+  },
+  {
+    "text": "It",
+    "start": 49.8311,
+    "end": 49.9061
+  },
+  {
+    "text": "can't",
+    "start": 49.9561,
+    "end": 50.1811
+  },
+  {
+    "text": "tell",
+    "start": 50.2561,
+    "end": 50.4561
+  },
+  {
+    "text": "you",
+    "start": 50.5061,
+    "end": 50.5811
+  },
+  {
+    "text": "who",
+    "start": 50.6061,
+    "end": 50.7061
+  },
+  {
+    "text": "passed",
+    "start": 50.7811,
+    "end": 51.0811
+  },
+  {
+    "text": "the",
+    "start": 51.1061,
+    "end": 51.1561
+  },
+  {
+    "text": "virus",
+    "start": 51.2311,
+    "end": 51.6311
+  },
+  {
+    "text": "to",
+    "start": 51.6811,
+    "end": 51.7561
+  },
+  {
+    "text": "them.",
+    "start": 51.8061,
+    "end": 51.9783
+  },
+  {
+    "text": "The",
+    "start": 52.171,
+    "end": 52.221
+  },
+  {
+    "text": "reporter",
+    "start": 52.271,
+    "end": 52.671
+  },
+  {
+    "text": "called",
+    "start": 52.721,
+    "end": 52.971
+  },
+  {
+    "text": "her",
+    "start": 53.021,
+    "end": 53.471
+  },
+  {
+    "text": "and",
+    "start": 53.571,
+    "end": 53.646
+  },
+  {
+    "text": "asked",
+    "start": 53.746,
+    "end": 54.071
+  },
+  {
+    "text": "if",
+    "start": 54.121,
+    "end": 54.196
+  },
+  {
+    "text": "she",
+    "start": 54.246,
+    "end": 54.321
+  },
+  {
+    "text": "recognized",
+    "start": 54.371,
+    "end": 55.021
+  },
+  {
+    "text": "any",
+    "start": 55.071,
+    "end": 55.246
+  },
+  {
+    "text": "of the",
+    "start": 55.271,
+    "end": 55.446
+  },
+  {
+    "text": "men.",
+    "start": 55.496,
+    "end": 55.7816
+  },
+  {
+    "text": "She",
+    "start": 56.0614,
+    "end": 56.1864
+  },
+  {
+    "text": "said,",
+    "start": 56.2614,
+    "end": 56.5364
+  },
+  {
+    "text": "Just",
+    "start": 56.5614,
+    "end": 56.8364
+  },
+  {
+    "text": "one.",
+    "start": 56.8864,
+    "end": 57.2034
+  },
+  {
+    "text": "The",
+    "start": 57.4871,
+    "end": 57.5621
+  },
+  {
+    "text": "guy",
+    "start": 57.6371,
+    "end": 57.9371
+  },
+  {
+    "text": "in",
+    "start": 57.9871,
+    "end": 58.0871
+  },
+  {
+    "text": "Paris.",
+    "start": 58.1371,
+    "end": 58.8121
+  },
+  {
+    "text": "He",
+    "start": 58.8621,
+    "end": 58.9371
+  },
+  {
+    "text": "took",
+    "start": 58.9871,
+    "end": 59.1371
+  },
+  {
+    "text": "the",
+    "start": 59.1871,
+    "end": 59.2371
+  },
+  {
+    "text": "picture.",
+    "start": 59.2871,
+    "end": 59.7964
+  }
+]

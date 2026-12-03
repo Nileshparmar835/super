@@ -1,0 +1,161 @@
+[
+  {
+    "id": "hook",
+    "spoken": "Three men in three different countries said they slept with the same woman on the same night.",
+    "speed": 1.12,
+    "pause": 0.1,
+    "labels": [
+      "Three",
+      "men",
+      "in",
+      "three",
+      "different",
+      "countries",
+      "said",
+      "they",
+      "slept",
+      "with the",
+      "same",
+      "woman",
+      "on the",
+      "same",
+      "night."
+    ]
+  },
+  {
+    "id": "cities",
+    "spoken": "One in Paris. One in Rome. And one in Berlin.",
+    "speed": 1.15,
+    "pause": 0.16
+  },
+  {
+    "id": "rumor",
+    "spoken": "A tabloid blamed her for a rise in H I V diagnoses across Europe.",
+    "speed": 1.12,
+    "pause": 0.09,
+    "labels": [
+      "A",
+      "tabloid",
+      "blamed",
+      "her",
+      "for a",
+      "rise",
+      "in",
+      "H",
+      "I",
+      "V",
+      "diagnoses",
+      "across",
+      "Europe."
+    ]
+  },
+  {
+    "id": "lie",
+    "spoken": "There was just one problem. The entire story was fake.",
+    "speed": 0.98,
+    "pause": 0.25,
+    "labels": [
+      "There was",
+      "just",
+      "one",
+      "problem.",
+      "The",
+      "entire",
+      "story",
+      "was",
+      "fake."
+    ]
+  },
+  {
+    "id": "desk",
+    "spoken": "When a reporter asked for proof, all three men sent him a photo.",
+    "speed": 1.16,
+    "pause": 0.1
+  },
+  {
+    "id": "coat",
+    "spoken": "Different streets. Different hotels. Same woman in a yellow coat.",
+    "speed": 1.13,
+    "pause": 0.12
+  },
+  {
+    "id": "notice",
+    "spoken": "Then he spotted something on her sleeve.",
+    "speed": 1.06,
+    "pause": 0.21
+  },
+  {
+    "id": "bee",
+    "spoken": "A bee.",
+    "speed": 0.97,
+    "pause": 0.29
+  },
+  {
+    "id": "wing",
+    "spoken": "In every single picture, that bee had its left wing folded at exactly the same angle.",
+    "speed": 1.13,
+    "pause": 0.15
+  },
+  {
+    "id": "stack",
+    "spoken": "He stacked the photos, lined up the buttons, and the whole street changed around her.",
+    "speed": 1.17,
+    "pause": 0.1
+  },
+  {
+    "id": "still",
+    "spoken": "She never moved an inch.",
+    "speed": 0.98,
+    "pause": 0.24
+  },
+  {
+    "id": "original",
+    "spoken": "He tracked down the original photograph and pulled back the crop.",
+    "speed": 1.13,
+    "pause": 0.11
+  },
+  {
+    "id": "poster",
+    "spoken": "She was standing beside a sign offering free H I V tests.",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "truth",
+    "spoken": "A new diagnosis tells you when someone found out. It can't tell you who passed the virus to them.",
+    "speed": 1.13,
+    "pause": 0.14
+  },
+  {
+    "id": "call",
+    "spoken": "The reporter called her and asked if she recognized any of the men.",
+    "speed": 1.1,
+    "pause": 0.15,
+    "labels": [
+      "The",
+      "reporter",
+      "called",
+      "her",
+      "and",
+      "asked",
+      "if",
+      "she",
+      "recognized",
+      "any",
+      "of the",
+      "men."
+    ]
+  },
+  {
+    "id": "reply",
+    "spoken": "She said, Just one.",
+    "speed": 0.97,
+    "pause": 0.21
+  },
+  {
+    "id": "last",
+    "spoken": "The guy in Paris. He took the picture.",
+    "speed": 0.99,
+    "pause": 0.78
+  }
+]

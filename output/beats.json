@@ -1,0 +1,104 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.80788,
+    "text": "Three men in three different countries said they slept with the same woman on the same night."
+  },
+  {
+    "id": "cities",
+    "start": 4.90787,
+    "speech_end": 7.7825,
+    "text": "One in Paris. One in Rome. And one in Berlin."
+  },
+  {
+    "id": "rumor",
+    "start": 7.9425,
+    "speech_end": 12.46496,
+    "text": "A tabloid blamed her for a rise in H I V diagnoses across Europe."
+  },
+  {
+    "id": "lie",
+    "start": 12.55496,
+    "speech_end": 16.0395,
+    "text": "There was just one problem. The entire story was fake."
+  },
+  {
+    "id": "desk",
+    "start": 16.2895,
+    "speech_end": 19.81375,
+    "text": "When a reporter asked for proof, all three men sent him a photo."
+  },
+  {
+    "id": "coat",
+    "start": 19.91375,
+    "speech_end": 23.74083,
+    "text": "Different streets. Different hotels. Same woman in a yellow coat."
+  },
+  {
+    "id": "notice",
+    "start": 23.86083,
+    "speech_end": 25.93533,
+    "text": "Then he spotted something on her sleeve."
+  },
+  {
+    "id": "bee",
+    "start": 26.14533,
+    "speech_end": 26.95312,
+    "text": "A bee."
+  },
+  {
+    "id": "wing",
+    "start": 27.24312,
+    "speech_end": 32.41613,
+    "text": "In every single picture, that bee had its left wing folded at exactly the same angle."
+  },
+  {
+    "id": "stack",
+    "start": 32.56612,
+    "speech_end": 36.9925,
+    "text": "He stacked the photos, lined up the buttons, and the whole street changed around her."
+  },
+  {
+    "id": "still",
+    "start": 37.0925,
+    "speech_end": 38.62313,
+    "text": "She never moved an inch."
+  },
+  {
+    "id": "original",
+    "start": 38.86312,
+    "speech_end": 42.33742,
+    "text": "He tracked down the original photograph and pulled back the crop."
+  },
+  {
+    "id": "poster",
+    "start": 42.44742,
+    "speech_end": 46.23279,
+    "text": "She was standing beside a sign offering free H I V tests."
+  },
+  {
+    "id": "truth",
+    "start": 46.47279,
+    "speech_end": 51.97829,
+    "text": "A new diagnosis tells you when someone found out. It can't tell you who passed the virus to them."
+  },
+  {
+    "id": "call",
+    "start": 52.11829,
+    "speech_end": 55.78162,
+    "text": "The reporter called her and asked if she recognized any of the men."
+  },
+  {
+    "id": "reply",
+    "start": 55.93162,
+    "speech_end": 57.20342,
+    "text": "She said, Just one."
+  },
+  {
+    "id": "last",
+    "start": 57.41342,
+    "speech_end": 59.79642,
+    "text": "The guy in Paris. He took the picture."
+  }
+]
